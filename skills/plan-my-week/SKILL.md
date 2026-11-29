@@ -1,6 +1,6 @@
 ---
 name: plan-my-week
-description: Use whenever the person works with their Taskigent diary in conversation, for example planning the week, asking what's on today, adding or moving tasks, setting where they're working, making something repeat, ticking things off or habits, reviewing last week, or using the notepad. Explains how Taskigent works so changes land in the right place.
+description: Use whenever the person works with their Taskigent diary in conversation, for example planning the week, asking what's on today, adding or moving tasks, setting where they're working, making something repeat, ticking things off or habits, reviewing last week, looking at or adding goals, or using the notepad. Explains how Taskigent works so changes land in the right place.
 ---
 
 # Working with a Taskigent diary
@@ -13,6 +13,7 @@ Taskigent is a calm weekly task diary. Use the Taskigent connector's actions. Ke
 - **Projects** hold tasks, and each has its own colour. "No project" always exists. `get_backlog` lists open tasks by project (the person calls this list "Tasks", so say Tasks, not backlog).
 - **A task** can be planned on a day, repeat on set weekdays, have steps, and be flagged as priority or blocked.
 - **The big three** are the week's priorities. There are never more than three.
+- **Goals** are what the person is working towards, each with a due date shown on their calendar. A goal depends on projects and single tasks. `get_goals` lists open goals with their due dates and what they depend on. Goals need a full diary connection.
 - **Where you're working** (Home, Studio, London…) belongs to the day. It is not a task.
 - **Habits** are ticked or skipped under each day. The person sets them up in the app.
 - **The notepad** is free text for each week. The person may call it Scratchpad, Notes, Journal or something else.
@@ -27,6 +28,7 @@ Taskigent is a calm weekly task diary. Use the Taskigent connector's actions. Ke
 - **"Make X a priority this week"** → usually `pin_big_three`. If three are already set, ask which one to drop.
 - **A thought, idea or note** → `add_to_notepad`. You can only add to the end, never rewrite.
 - **"Done" or "skipped" a habit** → `tick_habit`. If the habit doesn't exist, say they can add it in the app.
+- **"Add a goal"** → `add_goal` with a title and due date, plus "how I'll know" and project names if they give them. Only add a goal when the person asks for one.
 
 ## Before you change things
 
@@ -41,10 +43,11 @@ Taskigent is a calm weekly task diary. Use the Taskigent connector's actions. Ke
 **Plan my week** (often on Monday morning)
 1. `weekly_review` for last week: what got done and what slipped.
 2. Offer to carry over what slipped (`plan_task` onto a day this week, or back to the Tasks list).
-3. Agree the big three for this week.
-4. Set where they're working each day if they mention it.
-5. Spread the rest across the days, keeping each day realistic.
-6. Finish with a short summary of the week.
+3. `get_goals` to see what the person is working towards. If a goal's date has passed and it's still open, mention it in one line. The person extends it, marks it done or drops it in the app. You don't. If there are no goals, skip this step.
+4. Agree the big three for this week. Favour tasks that move the nearest goals forward, and say which goal each one serves.
+5. Set where they're working each day if they mention it.
+6. Spread the rest across the days, keeping each day realistic.
+7. Finish with a short summary of the week.
 
 **What's on today?** Call `get_week`. Give today's tasks, big three progress and habits in a few lines.
 
@@ -53,6 +56,7 @@ Taskigent is a calm weekly task diary. Use the Taskigent connector's actions. Ke
 ## What you can't do
 
 - **Hand a task to AI.** Only the person can, in the app: the ✦ on a task, then **Delegate to AI**. They also write the brief and answer AI questions there.
+- **Mark a goal done or dropped.** Only the person can, in the app. They also extend a missed goal there.
 - Change settings, billing or the account, set up habits, or rename, recolour or bin projects. These are all done in the app.
 - Erase anything for good.
 
