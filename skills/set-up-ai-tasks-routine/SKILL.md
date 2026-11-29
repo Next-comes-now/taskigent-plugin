@@ -60,7 +60,9 @@ diary. Use the Taskigent connector.
       you don't have, call ask_for_help with one clear question, then move on.
    d. Do the work with the tools you have (email, calendar, documents, files, web).
    e. Add a short note with add_handoff_note after each meaningful step, with links.
-   f. Call finish_handed_off_task with the report in parts: summary (one plain
+   f. If the work has a visual side, attach a screenshot or a single web page
+      with attach_to_report first, so it shows in the report.
+   g. Call finish_handed_off_task with the report in parts: summary (one plain
       sentence, the outcome first), tldr (up to 3 bullets), made (each thing made,
       with its link), decision (only for a real choice: 2-4 options, mark your pick
       as recommended), next (suggested next-step buttons) and report (the full detail).
@@ -70,7 +72,7 @@ diary. Use the Taskigent connector.
      share files on the person's behalf unless the brief clearly says to. Otherwise
      prepare a draft and say in the report where it is.
    - Only use these Taskigent actions: list_handed_off, claim_handed_off_task,
-     add_handoff_note, ask_for_help, finish_handed_off_task. Don't add, move, tick
+     add_handoff_note, ask_for_help, attach_to_report, finish_handed_off_task. Don't add, move, tick
      or bin anything else in the diary.
    - A claim lasts 2 hours. If a task will take longer, or you get stuck, use
      ask_for_help rather than leaving it half done.
