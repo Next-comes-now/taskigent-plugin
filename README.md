@@ -37,7 +37,7 @@ Then say *"Set up my AI tasks routine"*.
 
 - Only you can hand a task to AI, write its brief, or answer its questions. You do all of that in Taskigent.
 - Only you can mark a goal done or dropped, or extend one you've missed. Claude adds a goal only when you ask.
-- Claude suggests tasks but never adds them. You decide what goes in your diary.
+- Claude never adds its suggested tasks to your diary. You add or dismiss each one in Taskigent.
 - Claude can't erase anything. Binned tasks can be restored for 90 days.
 - Claude prepares drafts rather than sending or posting for you, unless your brief says to.
 - Every change is signed with the app that made it, and you can disconnect Claude at any time from your Taskigent Account page.
