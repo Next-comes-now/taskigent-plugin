@@ -23,6 +23,14 @@ The person hands tasks to AI in Taskigent, each with a short brief. Your job is 
 
 At the end, give a summary of two or three lines: what was finished, what needs the person, and anything skipped.
 
+## Weekly jobs
+
+Some handed-off tasks repeat, for example "every Monday, write the weekly report". `list_handed_off` shows them as a **weekly job** with **this run**'s date. Each week's run is a fresh piece of work:
+
+- Do it from the brief, for this week. The earlier notes you get are this run's only; last week's report isn't included.
+- If the brief says to build on last week (for example "compare with last week"), say so in the report rather than guessing at old figures.
+- Finishing ticks that day off in the diary. The task stays handed off and comes back on its next day, so don't worry that it's still listed.
+
 ## How far to go
 
 Each task has an outcome the person chose. It tells you how much they trust you with it. Follow it: don't do less, and don't do more.
