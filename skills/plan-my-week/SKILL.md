@@ -1,6 +1,6 @@
 ---
 name: plan-my-week
-description: Use whenever the person works with their Taskigent diary in conversation, for example planning the week, planning their day around their energy, asking what's on today, adding or moving tasks, setting where they're working, making something repeat, ticking things off, reviewing last week, looking at or adding goals, or using the notepad. Explains how Taskigent works so changes land in the right place.
+description: Use whenever the person works with their Taskigent diary in conversation, for example planning the week, planning or time-blocking their day around their energy (their rhythm: they may say energy levels, energy pattern, peak hours, focus time, when they're sharpest, body clock), asking what's on today, adding or moving tasks, setting where they're working, making something repeat, ticking things off, reviewing last week, looking at or adding goals, or using the notepad. Explains how Taskigent works so changes land in the right place.
 ---
 
 # Working with a Taskigent diary
@@ -50,7 +50,10 @@ Taskigent is a calm weekly task diary. Use the Taskigent connector's actions. Ke
 6. Spread the rest across the days, keeping each day realistic.
 7. Finish with a short summary of the week.
 
-**Plan my day** ("plan my day around my energy", "plan tomorrow")
+**Plan my day** ("plan my day around my energy", "align my day with my energy levels", "fit my tasks to when I'm sharpest", "time-block tomorrow", "when should I do X today?")
+
+Taskigent calls it **Your rhythm**. People may say energy, energy levels, energy pattern or curve, peaks and dips, when I'm sharpest or most focused, best or productive hours, peak time, focus time, deep work time, body clock, chronotype, early bird or night owl, natural rhythm or routine. They all mean the rhythm in `get_day`.
+
 1. `get_day` for that day (today if they don't say).
 2. Put the hardest and most important work (big three, goal tasks, deep or creative work) in High energy parts; steady work in Medium; quick jobs, admin, calls and email in Low. A part's name is a hint too: calls in Calls, reading in Reading. Leave parts like Lunch, Family or Wind down alone unless asked.
 3. Never over a meeting. Leave a little room around meetings and between tasks; don't fill every minute. If it's today, nothing before now.
