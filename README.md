@@ -4,7 +4,7 @@
 
 This plugin connects your diary to Claude:
 
-- **Plan my week:** plan the week, check in on today, capture tasks, set where you're working, make things repeat, tick off tasks (habits are repeating tasks), see and add goals, and add to your notepad, all by asking Claude. When planning the week, Claude checks your goals first and favours the work that moves the nearest ones forward.
+- **Plan my week:** check in at the start and end of each day and week ("start my day", "end my week"), plan the week, check in on today, capture tasks, set where you're working, make things repeat, tick off tasks (habits are repeating tasks), see and add goals, and add to your notepad, all by asking Claude. When planning the week, Claude checks your goals first and favours the work that moves the nearest ones forward.
 - **Suggest my tasks:** say *"suggest tasks for this week"*. Claude looks through your email, calendar and recent chats for things you need to do, and suggests up to 15 tasks, each with why and where it came from. They wait in your Suggested list in Taskigent until you add or dismiss them.
 - **Do my AI tasks:** Claude picks up the tasks you've handed to AI in Taskigent, does them, and reports back on each task. If it needs you, it asks.
 - **Set up my AI tasks routine:** Claude asks when you want it to run (any time of day) and sets up the scheduled routine for you.

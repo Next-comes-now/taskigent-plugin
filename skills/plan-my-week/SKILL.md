@@ -1,6 +1,6 @@
 ---
 name: plan-my-week
-description: Use whenever the person works with their Taskigent diary in conversation, for example planning the week, planning or time-blocking their day around their energy (their rhythm: they may say energy levels, energy pattern, peak hours, focus time, when they're sharpest, body clock), asking what's on today, adding or moving tasks, setting where they're working, making something repeat, ticking things off, reviewing last week, looking at or adding goals, or using the notepad. Explains how Taskigent works so changes land in the right place.
+description: Use whenever the person works with their Taskigent diary in conversation, for example a check-in (start my day, end my day, start my week, end my week), planning the week, planning or time-blocking their day around their energy (their rhythm: they may say energy levels, energy pattern, peak hours, focus time, when they're sharpest, body clock), asking what's on today, adding or moving tasks, setting where they're working, making something repeat, ticking things off, reviewing last week, looking at or adding goals, or using the notepad. Explains how Taskigent works so changes land in the right place.
 ---
 
 # Working with a Taskigent diary
@@ -40,6 +40,15 @@ Taskigent is a calm weekly task diary. Use the Taskigent connector's actions. Ke
 - Binning is safe to undo (`restore_task`), but still confirm before binning more than one task.
 
 ## Common requests
+
+**Check-ins** ("start my day", "morning check-in", "end my day", "wrap up my day", "start my week", "plan my week", "end my week", "close the week", "Friday review")
+
+Four short conversations: **start_day**, **end_day**, **start_week** and **end_week**. Call `check_in` with the right one. It returns what to read and the steps to follow, so the check-in runs the same way in every AI app. Follow its steps:
+
+- A calm conversation, not a report: short sentences, no tables (it may be spoken aloud).
+- One question at a time, two or three at most.
+- Give the brief, then change nothing until they say yes.
+- Start of week covers what used to be "Plan my week" below; use the steps below only if `check_in` isn't available.
 
 **Plan my week** (often on Monday morning)
 1. `weekly_review` for last week: what got done and what slipped.
