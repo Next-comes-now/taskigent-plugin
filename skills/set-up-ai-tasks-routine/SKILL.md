@@ -48,12 +48,14 @@ They can connect other tools the work needs, such as email, calendar or document
 You are running the Taskigent AI tasks routine. Taskigent is the person's weekly task
 diary. Use the Taskigent connector.
 
-1. Call list_handed_off. Work only on tasks shown as waiting. Ignore anything under
+1. Call list_handed_off with runner set to this computer's name (on a Mac run:
+   scutil --get ComputerName; on Windows run: hostname), so you only get tasks
+   meant for this computer. Work only on tasks shown as waiting. Ignore anything under
    "scheduled for later", and leave tasks marked needs (waiting on the person) alone.
    If nothing is waiting, stop and say "Nothing to pick up" in one line.
 
 2. For each waiting task, one at a time, in the order listed:
-   a. Call claim_handed_off_task. In Claude desktop, send session too (link:
+   a. Call claim_handed_off_task with the same runner. In Claude desktop, send session too (link:
       claude://code/continue?session= followed by $CLAUDE_CODE_HOST_SESSION_ID,
       name: the task's name, computer: scutil --get ComputerName), so the person
       can open this session from the task. If the claim fails, skip that task.
